@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hello there, I'm IvoryBeagle22 🧩
 
-<!--
-**IvoryBeagle22/IvoryBeagle22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building cool things on the internet. Site reliability engineer.
 
-Here are some ideas to get you started:
+**Things I build with:** `Rust & WebAssembly` · `SQL` · `Ruby` · `Python & FastAPI` · `JavaScript & React` · `Java` · `Python, Go & Rust`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 🌱 Learning Latvian and French
+- 🗣️ Learning Indonesian & Swedish
+- 📍 Based in Ann Arbor United States
+- 🎯 Interested in type systems and Python
+
+### Currently
+
+- 🧪 Exploring testing
+- 🔨 Building a browser extension
+- 📚 Learning Scala and C
+
+### Languages
+
+- Learning Arabic & Vietnamese
+
+### When I'm not coding
+
+- Big on running
+- Collecting hobbies faster than time
+
+### On my radar
+
+- type systems
+- Python
+- CSS
